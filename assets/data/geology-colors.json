@@ -1,0 +1,107 @@
+[
+  {
+    "code": "Q",
+    "index": "Q",
+    "name": "Четвертичные отложения",
+    "fillColor": "#d9c06c",
+    "count": 5
+  },
+  {
+    "code": "N",
+    "index": "N",
+    "name": "Неоген",
+    "fillColor": "#e9d36d",
+    "count": 3
+  },
+  {
+    "code": "T",
+    "index": "T",
+    "name": "Триас",
+    "fillColor": "#d5a87e",
+    "count": 3
+  },
+  {
+    "code": "P2t",
+    "index": "P₂t",
+    "name": "Геологический индекс P₂t",
+    "fillColor": "#e5cc82",
+    "count": 5
+  },
+  {
+    "code": "P2kz",
+    "index": "P₂kz",
+    "name": "Геологический индекс P₂kz",
+    "fillColor": "#dfc967",
+    "count": 5
+  },
+  {
+    "code": "P2u",
+    "index": "P₂u",
+    "name": "Геологический индекс P₂u",
+    "fillColor": "#e0c069",
+    "count": 2
+  },
+  {
+    "code": "P1ar",
+    "index": "P₁ar",
+    "name": "Геологический индекс P₁ar",
+    "fillColor": "#d6a34e",
+    "count": 4
+  },
+  {
+    "code": "C1",
+    "index": "C₁",
+    "name": "Геологический индекс C₁",
+    "fillColor": "#b5af74",
+    "count": 3
+  },
+  {
+    "code": "C2-3",
+    "index": "C₂–₃",
+    "name": "Геологический индекс C₂–₃",
+    "fillColor": "#c2b977",
+    "count": 2
+  },
+  {
+    "code": "D",
+    "index": "D",
+    "name": "Девон",
+    "fillColor": "#bd9244",
+    "count": 1
+  },
+  {
+    "code": "S",
+    "index": "S",
+    "name": "Силур — индекс S",
+    "fillColor": "#dfbc80",
+    "count": 1
+  },
+  {
+    "code": "U1",
+    "index": "U1",
+    "name": "Индекс не читается (оранжевый контур)",
+    "fillColor": "#e1ad54",
+    "count": 4
+  },
+  {
+    "code": "U2",
+    "index": "U2",
+    "name": "Индекс не читается (горчичный контур)",
+    "fillColor": "#c2ac48",
+    "count": 1
+  },
+  {
+    "code": "U3",
+    "index": "U3",
+    "name": "Индекс не читается (бежевый контур)",
+    "fillColor": "#e0c376",
+    "count": 1
+  },
+  {
+    "code": "U4",
+    "index": "U4",
+    "name": "Индекс не читается (оливковый контур)",
+    "fillColor": "#baab6a",
+    "count": 1
+  }
+]
